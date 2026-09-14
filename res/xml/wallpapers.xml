@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Paranoid Android
+
+     SPDX-License-Identifier: GPL-2.0
+-->
+<wallpapers>
+
+    <category
+        id="paranoid_papers"
+        title="@string/app_name"
+        featured="wallpaper_23">
+
+        <static-wallpaper
+            id="wallpaper_23"
+            src="@drawable/wallpaper_23"
+            thumbnail="@drawable/wallpaper_23_small" />
+
+        <static-wallpaper
+            id="wallpaper_22"
+            src="@drawable/wallpaper_22"
+            thumbnail="@drawable/wallpaper_22_small" />
+
+        <static-wallpaper
+            id="wallpaper_21"
+            src="@drawable/wallpaper_21"
+            thumbnail="@drawable/wallpaper_21_small" />
+
+        <static-wallpaper
+            id="wallpaper_20"
+            src="@drawable/wallpaper_20"
+            thumbnail="@drawable/wallpaper_20_small" />
+
+        <static-wallpaper
+            id="wallpaper_19"
+            src="@drawable/wallpaper_19"
+            thumbnail="@drawable/wallpaper_19_small" />
+
+        <static-wallpaper
+            id="wallpaper_18"
+            src="@drawable/wallpaper_18"
+            thumbnail="@drawable/wallpaper_18_small" />
+
+        <static-wallpaper
+            id="wallpaper_17"
+            src="@drawable/wallpaper_17"
+            thumbnail="@drawable/wallpaper_17_small" />
+
+        <static-wallpaper
+            id="wallpaper_16"
+            src="@drawable/wallpaper_16"
+            thumbnail="@drawable/wallpaper_16_small" />
+
+        <static-wallpaper
+            id="wallpaper_15"
+            src="@drawable/wallpaper_15"
+            thumbnail="@drawable/wallpaper_15_small" />
+
+        <static-wallpaper
+            id="wallpaper_14"
+            src="@drawable/wallpaper_14"
+            thumbnail="@drawable/wallpaper_14_small" />
+
+        <static-wallpaper
+            id="wallpaper_13"
+            src="@drawable/wallpaper_13"
+            thumbnail="@drawable/wallpaper_13_small" />
+
+        <static-wallpaper
+            id="wallpaper_12"
+            src="@drawable/wallpaper_12"
+            thumbnail="@drawable/wallpaper_12_small" />
+
+        <static-wallpaper
+            id="wallpaper_11"
+            src="@drawable/wallpaper_11"
+            thumbnail="@drawable/wallpaper_11_small" />
+
+        <static-wallpaper
+            id="wallpaper_10"
+            src="@drawable/wallpaper_10"
+            thumbnail="@drawable/wallpaper_10_small" />
+
+        <static-wallpaper
+            id="wallpaper_9"
+            src="@drawable/wallpaper_9"
+            thumbnail="@drawable/wallpaper_9_small" />
+
+        <static-wallpaper
+            id="wallpaper_8"
+            src="@drawable/wallpaper_8"
+            thumbnail="@drawable/wallpaper_8_small" />
+
+        <static-wallpaper
+            id="wallpaper_7"
+            src="@drawable/wallpaper_7"
+            thumbnail="@drawable/wallpaper_7_small" />
+
+        <static-wallpaper
+            id="wallpaper_6"
+            src="@drawable/wallpaper_6"
+            thumbnail="@drawable/wallpaper_6_small" />
+
+        <static-wallpaper
+            id="wallpaper_5"
+            src="@drawable/wallpaper_5"
+            thumbnail="@drawable/wallpaper_5_small" />
+
+        <static-wallpaper
+            id="wallpaper_4"
+            src="@drawable/wallpaper_4"
+            thumbnail="@drawable/wallpaper_4_small" />
+
+        <static-wallpaper
+            id="wallpaper_3"
+            src="@drawable/wallpaper_3"
+            thumbnail="@drawable/wallpaper_3_small" />
+
+        <static-wallpaper
+            id="wallpaper_2"
+            src="@drawable/wallpaper_2"
+            thumbnail="@drawable/wallpaper_2_small" />
+
+        <static-wallpaper
+            id="wallpaper_1"
+            src="@drawable/wallpaper_1"
+            thumbnail="@drawable/wallpaper_1_small" />
+
+        <static-wallpaper
+            id="wallpaper_0"
+            src="@drawable/wallpaper_0"
+            thumbnail="@drawable/wallpaper_0_small" />
+
+    </category>
+
+</wallpapers>
